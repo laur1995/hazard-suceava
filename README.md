@@ -65,7 +65,7 @@ hazard-suceava/
 ## Output
 The final result is a slope susceptibility map highlighting terrain instability risk zones based on slope gradient classification.
 ### Slope Susceptibility Map – Obcina Bucovinei Area (Suceava County)
-![Slope Susceptibility Map](output/slope_map_suceava.png)
+![Slope Susceptibility Map](hazard_suceava/output/slope_map_suceava.png)
 ---
 
 ## Author
